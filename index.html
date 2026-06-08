@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parveen Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:white;
+    font-family:Arial, sans-serif;
+}
+.glass{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+}
+.card{
+    transition:0.4s;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(59,130,246,0.6);
+}
+.profile{
+    box-shadow:0 0 40px #38bdf8;
+}
+</style>
+</head>
+<body>
+<!-- HERO -->
+<section class="min-h-screen flex items-center justify-center px-6">
+<div class="glass rounded-3xl p-10 max-w-6xl w-full">
+<div class="grid md:grid-cols-2 gap-10 items-center">
+<div class="text-center">
+<img src="profile.jpeg" alt="profile photo"
+class="w-64 h-64 mx-auto rounded-full object-cover border-4 border-cyan-400 profile">
+<h1 class="text-4xl font-bold mt-6">
+KATHEEZA PARVEEN ANSARI
+</h1>
+<p class="text-cyan-300 text-xl mt-3">
+Creative Editor
+</p>
+</div>
+<div>
+<h2 class="text-4xl font-bold text-cyan-300 mb-6">
+About Me
+</h2>
+<p class="text-gray-300 leading-8">
+“BTech student passionate about learning new technologies, improving skills, and exploring opportunities in the tech field. Eager to grow, learn, and contribute.”
+“Motivated BTech student with a keen interest in technology and continuous learning. Looking for opportunities to gain experience, build skills, and grow professionally.”
+</p>
+<div class="flex gap-4 mt-8">
+<a href="https://github.com/khateeja2005"
+class="bg-cyan-500 px-6 py-3 rounded-xl">
+GitHub
+</a>
+<a href="https://www.linkedin.com/in/khateeja-parveen-517507375/"
+class="bg-blue-500 px-6 py-3 rounded-xl">
+LinkedIn
+</a>
+<a href="https://www.instagram.com/__parveen06/"
+class="bg-purple-500 px-6 py-3 rounded-xl">
+Instagram
+</a>
+</div>
+<!-- RESUME BUTTON -->
+<div class="mt-8">
+  <a href="#"
+  download
+  class="bg-gradient-to-r from-cyan-500 to-purple-600 px-8 py-4 rounded-xl font-bold hover:scale-110 duration-300 inline-block">
+  📄 Download Resume
+  </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SKILLS -->
+<section class="py-20 px-6">
+<h1 class="text-center text-4xl font-bold mb-16">
+Skills
+</h1>
+<div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<div class="glass card p-8 rounded-3xl text-center">
+<h2 class="text-3xl">💻</h2>
+<p class="mt-4">C</p>
+</div>
+<div class="glass card p-8 rounded-3xl text-center">
+<h2 class="text-3xl">⚡</h2>
+<p class="mt-4">Python</p>
+</div>
+<div class="glass card p-8 rounded-3xl text-center">
+<h2 class="text-3xl">🍵</h2>
+<p class="mt-4">Java</p>
+</div>
+</div>
+</section>
+<!-- PROJECTS -->
+<section class="py-20 px-6">
+<h1 class="text-center text-5xl font-bold mb-16">
+Projects
+</h1> 
+<div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+<div class="glass card rounded-3xl overflow-hidden h-[420px]">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT94qzalt0oBHgnnyEqdBK5XFDZIp3nW2Cxcg&s" class="h-56 w-full object-cover">
+<div class="p-6">
+<h2 class="text-2xl font-bold">Developer Skill Analyzer Platform</h2>
+<p class="mt-4 text-gray-300">Developer an intelligent web platform to analyze developer skills and identify skill gaps</p>
+</div>
+</div>
+<div class="glass card rounded-3xl overflow-hidden h-[420px]">
+<img src="https://media.istockphoto.com/id/2022774836/photo/coding-concept-digital-background-with-an-abstract-particles-and-parts-of-code-strings.jpg?s=612x612&w=0&k=20&c=_Z2ezeHvcByzraT2CMPaid9EAkMI5iZxdwRgXoolBEU=" class="h-56 w-full object-cover">
+<div class="p-6">
+<h2 class="text-2xl font-bold">SPYDIBOT</h2>
+<p class="mt-4 text-gray-300">Automated robot for safe wall cleaning</p>
+</div>
+</div>
+<div class="glass card rounded-3xl overflow-hidden h-[420px]">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" class="h-56 w-full object-cover">
+<div class="p-6">
+<h2 class="text-2xl font-bold">Calculator</h2>
+<p class="mt-4 text-gray-300">Stylish calculator application with responsive layout and smooth interactive buttons.
+</p>
+</div>
+</div>
+</section>
+<!-- ACHIEVEMENTS -->
+<section class="py-20 px-6 max-w-5xl mx-auto">
+<h1 class="text-center text-5xl font-bold mb-12">
+Achievements
+</h1>
+<div class="glass p-8 rounded-3xl">
+<p class="leading-10 text-lg">
+• <a href="#" target="_blank" class="text-cyan-300">Participated in Devjam 1.0 hackathon</a><br>
+• <a href="#" target="_blank" class="text-cyan-300">Participated in Viksit Bharat Youth Parliament</a><br>
+• <a href="#" target="_blank" class="text-cyan-300">Python Programming certification</a><br>
+• <a href="#" target="_blank" class="text-cyan-300">TATA Innovation Hub Appreciation Certification</a><br>
+</p>
+</div>
+</section>
+<!-- CONTACT -->
+<section class="py-20 px-6 text-center">
+<h1 class="text-5xl font-bold">
+Contact
+</h1>
+<div class="glass max-w-3xl mx-auto p-8 rounded-3xl mt-10">
+<h2 class="text-2xl text-cyan-300">
+Email : khateejaparveen06@gmail.com
+</h2>
+<h2 class="text-2xl text-purple-300 mt-4">
+Phone : 9618236778
+</h2>
+</div>
+</section>
+<footer class="text-center py-8 text-gray-400">
+© 2026 Parveen|Creative Portfolio✨
+</footer>
+</body>
+</html> 
